@@ -74,7 +74,7 @@
     "stage": "E"
   },
   "scripts": {
-    "build": "node ../../tooling/workspace/build-package.mjs",
+    "build": "node scripts/build-package.mjs",
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
@@ -93,12 +93,12 @@
     "@testing-library/react": "^16.1.0",
     "@vitejs/plugin-react": "^4.3.4",
     "jsdom": "^25.0.1",
-    "vitest": "catalog:",
-    "@types/react": "catalog:",
-    "@types/react-dom": "catalog:",
-    "react": "catalog:",
-    "react-dom": "catalog:",
-    "typescript": "catalog:"
+    "vitest": "^3.2.6",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.0.1",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "typescript": "5.7.2"
   },
   "publishConfig": {
     "access": "public"
