@@ -1,0 +1,20 @@
+{
+  "$comment": "Bundle budget of the shell's published surface. The budget is the measured size plus 15 %; the measurement is taken with the esbuild metafile (see tests/shell/bundle-measure.mjs). Re-baseline only with a reviewed commit. React and the design system are externals: the host provides them, and neither is code this job owns. The design system's own barrel cannot be bundled at all (duplicate export, cross-job request CJ-0001), so the total cost of a consumer's bundle is not measurable here.",
+  "tool": "esbuild metafile, esm/browser bundle, minified, react and @ottili/foundation-ui external",
+  "budgetFactor": 1.15,
+  "measuredAt": "2026-10-21",
+  "measured": {
+    "foundation-shell/shell": {
+      "bytes": 19339,
+      "gzipBytes": 6623,
+      "inputs": 18
+    }
+  },
+  "budgets": {
+    "foundation-shell/shell": {
+      "bytes": 22240,
+      "gzipBytes": 7617,
+      "inputs": 18
+    }
+  }
+}

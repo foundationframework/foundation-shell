@@ -1,0 +1,33 @@
+{
+  "$comment": "The measured numbers of the last browser run of the shell. The readme publishes them and the unit test ties the two together, so the readme cannot quote a number that no run produced. Re-record with \"node tests/shell/measure-performance.mjs --update\" after a run of \"node packages/foundation-shell/tests/shell/browser/run-e2e.mjs\". The host is shared: the numbers are a ceiling, not a promise.",
+  "measuredAt": "2026-10-21T06:00:06.331Z",
+  "render": {
+    "navigation": {
+      "rows": 10000,
+      "durationMs": 410.5,
+      "domNodes": 40061
+    },
+    "inbox": {
+      "rows": 10000,
+      "durationMs": 234.2,
+      "domNodes": 10085
+    }
+  },
+  "scaling": {
+    "smallRows": 1000,
+    "smallDurationMs": 166.5,
+    "largeRows": 10000,
+    "largeDurationMs": 395.3
+  },
+  "memory": {
+    "cycles": 200,
+    "heapGrowthBytes": 641644,
+    "listeners": {
+      "document": 1,
+      "window": 13,
+      "container": 142
+    },
+    "observersCreated": 200,
+    "observersDisconnected": 200
+  }
+}

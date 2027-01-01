@@ -1,0 +1,110 @@
+{
+  "name": "@ottili/foundation-shell",
+  "version": "3.0.0-alpha.1",
+  "description": "Ottili Foundation application shell — AppShell, Topbar, Sidebar, QuickCreate, navigation and switchers (workstream E)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./AppShell": {
+      "types": "./dist/AppShell.d.ts",
+      "import": "./dist/AppShell.js"
+    },
+    "./ContentArea": {
+      "types": "./dist/ContentArea.d.ts",
+      "import": "./dist/ContentArea.js"
+    },
+    "./Topbar": {
+      "types": "./dist/Topbar.d.ts",
+      "import": "./dist/Topbar.js"
+    },
+    "./Sidebar": {
+      "types": "./dist/Sidebar.d.ts",
+      "import": "./dist/Sidebar.js"
+    },
+    "./switchers": {
+      "types": "./dist/switchers.d.ts",
+      "import": "./dist/switchers.js"
+    },
+    "./Breadcrumbs": {
+      "types": "./dist/Breadcrumbs.d.ts",
+      "import": "./dist/Breadcrumbs.js"
+    },
+    "./RightRail": {
+      "types": "./dist/RightRail.d.ts",
+      "import": "./dist/RightRail.js"
+    },
+    "./QuickCreate": {
+      "types": "./dist/QuickCreate.d.ts",
+      "import": "./dist/QuickCreate.js"
+    },
+    "./navigation": {
+      "types": "./dist/navigation/index.d.ts",
+      "import": "./dist/navigation/index.js"
+    },
+    "./attach": {
+      "types": "./dist/attach.d.ts",
+      "import": "./dist/attach.js"
+    },
+    "./shell": {
+      "types": "./dist/shell/index.d.ts",
+      "import": "./dist/shell/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "ottili": {
+    "layer": "foundation",
+    "runtime": [
+      "B",
+      "-",
+      "S",
+      "-"
+    ],
+    "runtime_proven_by_d0_consumers": [
+      "S"
+    ],
+    "version_group": "3.0.0-alpha.1",
+    "stage": "E"
+  },
+  "scripts": {
+    "build": "node ../../tooling/workspace/build-package.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@ottili/contracts-core": "3.0.0-alpha.1",
+    "@ottili/foundation-contracts": "3.0.0-alpha.1",
+    "@ottili/foundation-core": "3.0.0-alpha.1",
+    "@ottili/foundation-design": "3.0.0-alpha.1",
+    "@ottili/foundation-ui": "3.0.0-alpha.1"
+  },
+  "peerDependencies": {
+    "react": "^18.3.0 || ^19.0.0",
+    "react-dom": "^18.3.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "vitest": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "typescript": "catalog:"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foundationframework/foundation-shell.git"
+  }
+}
