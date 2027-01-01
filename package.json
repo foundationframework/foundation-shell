@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-shell",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation application shell — AppShell, Topbar, Sidebar, QuickCreate, navigation and switchers (workstream E)",
   "license": "Apache-2.0",
   "type": "module",
@@ -78,11 +78,11 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@ottili/contracts-core": "3.0.0-alpha.1",
-    "@ottili/foundation-contracts": "3.0.0-alpha.1",
-    "@ottili/foundation-core": "3.0.0-alpha.1",
-    "@ottili/foundation-design": "3.0.0-alpha.1",
-    "@ottili/foundation-ui": "3.0.0-alpha.1"
+    "@ottili/contracts-core": "3.0.0-alpha.2",
+    "@ottili/foundation-contracts": "3.0.0-alpha.2",
+    "@ottili/foundation-core": "3.0.0-alpha.2",
+    "@ottili/foundation-design": "3.0.0-alpha.2",
+    "@ottili/foundation-ui": "3.0.0-alpha.2"
   },
   "peerDependencies": {
     "react": "^18.3.0 || ^19.0.0",
